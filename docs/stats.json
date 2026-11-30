@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-11-29T15:56:18.952166",
+  "gegenereerd": "2026-11-30T19:50:18.338267",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 76
+      "aantal": 75
     },
     {
       "naam": "politiek",
@@ -45,10 +45,17 @@
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 23
+      "aantal": 22
     }
   ],
   "recent": [
+    {
+      "titel": "‘t Meiske van d’ Dender strijkt neer in Dendermonde",
+      "url": "https://www.dendermonde.be/nieuws/t-meiske-van-d-dender-strijkt-neer-in-dendermonde",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-11-30T19:50:18.332319+00:00",
+      "thema": "natuur"
+    },
     {
       "titel": "RegioAppelsVerko moet noodlozingen in Appels stoppen: \"Geen vergunning en onaanvaardbare geurhinder\"vr 27 nov.",
       "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/verko-moet-stoppen-met-lozen-ongezuiverd-afvalwater-in-riolen-st/",
@@ -391,20 +398,9 @@
       "bron": "VRT NWS",
       "datum": "2026-11-06T14:42:11.999717+00:00",
       "thema": "veiligheid"
-    },
-    {
-      "titel": "Project Kazerne is niet geselecteerd voor de Vlaamse erfgoedsubsidie ‘Iconisch Erfgoed’",
-      "url": "https://www.dendermonde.be/nieuws/project-kazerne-erfgoedsubsidie-iconisch-erfgoed",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-05T15:02:41.182974+00:00",
-      "thema": "cultuur"
     }
   ],
   "weekly": [
-    {
-      "week": "2026-W39",
-      "aantal": 1
-    },
     {
       "week": "2026-W40",
       "aantal": 10
@@ -436,6 +432,10 @@
     {
       "week": "2026-W47",
       "aantal": 17
+    },
+    {
+      "week": "2026-W48",
+      "aantal": 1
     }
   ]
 }
