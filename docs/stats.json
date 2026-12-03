@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-02T03:47:29.089176",
+  "gegenereerd": "2026-12-03T08:29:33.365344",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 76
+      "aantal": 77
     },
     {
       "naam": "politiek",
@@ -11,7 +11,7 @@
     },
     {
       "naam": "mobiliteit",
-      "aantal": 12
+      "aantal": 13
     },
     {
       "naam": "sport",
@@ -37,7 +37,7 @@
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 100
+      "aantal": 102
     },
     {
       "naam": "VRT NWS",
@@ -49,6 +49,20 @@
     }
   ],
   "recent": [
+    {
+      "titel": "Kerstmarkt zorgt voor tijdelijke verkeersmaatregelen in Denderhoutem.",
+      "url": "https://denderjournaal.be/kerstmarkt-zorgt-voor-tijdelijke-verkeersmaatregelen-in-denderhoutem/",
+      "bron": "Dender Journaal",
+      "datum": "Wed, 02 Dec 2026 16:00:27 +0000",
+      "thema": "mobiliteit"
+    },
+    {
+      "titel": "Woonmaatschappij Dender-Zuid waarschuwt voor gevolgen van afschaffing kredietbemiddeling: “Sociale lener dreigt in de kou te staan”",
+      "url": "https://denderjournaal.be/woonmaatschappij-dender-zuid-waarschuwt-voor-gevolgen-van-afschaffing-kredietbemiddeling-sociale-lener-dreigt-in-de-kou-te-staan/",
+      "bron": "Dender Journaal",
+      "datum": "Wed, 02 Dec 2026 16:39:23 +0000",
+      "thema": "natuur"
+    },
     {
       "titel": "Verko waarschuwt uit voorzorg: wees waakzaak met persoonlijke gegevens",
       "url": "https://www.dendermonde.be/nieuws/cyberincident-recyclageparken",
@@ -384,26 +398,12 @@
       "bron": "VRT NWS",
       "datum": "2026-11-07T13:39:26.283629+00:00",
       "thema": "veiligheid"
-    },
-    {
-      "titel": "Oude Vest: stad neemt kennis van het arrest van de Raad voor Vergunningsbetwistingen",
-      "url": "https://www.dendermonde.be/nieuws/oude-vest-stad-neemt-kennis-van-het-arrest-van-de-raad-voor-vergunningsbetwistingen",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-06T14:42:13.704406+00:00",
-      "thema": "veiligheid"
-    },
-    {
-      "titel": "RegioDendermondeDendermonde lanceert zoektocht rond goudschat voor jonge toeristen: \"We denken ook aan activiteiten voor volwassenen\"do 5 nov.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/05/dendermonde-toerisme-goudschat-kinderen-inspiratie/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-06T14:42:11.999855+00:00",
-      "thema": "natuur"
     }
   ],
   "weekly": [
     {
       "week": "2026-W40",
-      "aantal": 5
+      "aantal": 4
     },
     {
       "week": "2026-W41",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W48",
-      "aantal": 4
+      "aantal": 6
     }
   ]
 }
