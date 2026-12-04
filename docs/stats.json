@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-03T08:29:33.365344",
+  "gegenereerd": "2026-12-04T15:31:42.817935",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 77
+      "aantal": 78
     },
     {
       "naam": "politiek",
@@ -11,7 +11,7 @@
     },
     {
       "naam": "mobiliteit",
-      "aantal": 13
+      "aantal": 14
     },
     {
       "naam": "sport",
@@ -22,11 +22,11 @@
       "aantal": 9
     },
     {
-      "naam": "veiligheid",
+      "naam": "cultuur",
       "aantal": 8
     },
     {
-      "naam": "cultuur",
+      "naam": "veiligheid",
       "aantal": 7
     },
     {
@@ -41,14 +41,42 @@
     },
     {
       "naam": "VRT NWS",
-      "aantal": 24
+      "aantal": 25
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 24
+      "aantal": 25
     }
   ],
   "recent": [
+    {
+      "titel": "Opheffing tijdelijk onttrekkingsverbod voor alle onttrekkingszones van onbevaarbare waterlopen en publieke grachten",
+      "url": "https://www.dendermonde.be/nieuws/opheffing-tijdelijk-onttrekkingsverbod-voor-alle-onttrekkingszones-van-onbevaarbare-waterlopen-en-pu",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-04T15:31:42.814053+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "Hakhoutbeheer langs de Dender en Oude Dender",
+      "url": "https://www.dendermonde.be/nieuws/hakhoutbeheer-langs-de-waterweg",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-04T15:31:42.814034+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "RegioMeiseOnbekende gooit grote steen op wagen van Jens op snelweg in Meise: \"Seconde later en hij zat door voorruit\"do 3 dec.",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/meise-steen-a12-bestelwagen-bluts-gooier/",
+      "bron": "VRT NWS",
+      "datum": "2026-12-04T15:31:40.647874+00:00",
+      "thema": "mobiliteit"
+    },
+    {
+      "titel": "RegioDendermondeJan Annemans werd blind, maar wint nu Lion-Francoutprijs als oprichter van scheepvaartmuseum Baasrode: \"Een bekroning\"10 uur geleden",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/jan-annemans-scheepvaartmuseum-baasrode-prijs-lion-francout/",
+      "bron": "VRT NWS",
+      "datum": "2026-12-04T15:31:40.647790+00:00",
+      "thema": "cultuur"
+    },
     {
       "titel": "Kerstmarkt zorgt voor tijdelijke verkeersmaatregelen in Denderhoutem.",
       "url": "https://denderjournaal.be/kerstmarkt-zorgt-voor-tijdelijke-verkeersmaatregelen-in-denderhoutem/",
@@ -370,40 +398,12 @@
       "bron": "Stad Dendermonde",
       "datum": "2026-11-13T14:59:28.113031+00:00",
       "thema": "algemeen"
-    },
-    {
-      "titel": "Vlaams Belang-voorstel om 11 juli-viering in Denderleeuw te versterken weggestemd.",
-      "url": "https://denderjournaal.be/vlaams-belang-voorstel-om-11-juli-viering-in-denderleeuw-te-versterken-weggestemd/",
-      "bron": "Dender Journaal",
-      "datum": "Fri, 13 Nov 2026 12:57:32 +0000",
-      "thema": "mobiliteit"
-    },
-    {
-      "titel": "Hoe schuil je bij een noodsituatie?",
-      "url": "https://www.dendermonde.be/nieuws/schuilen",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-12T15:40:52.455166+00:00",
-      "thema": "algemeen"
-    },
-    {
-      "titel": "Slimme reistips voor wie binnenkort vertrekt uit de Denderstreek.",
-      "url": "https://denderjournaal.be/slimme-reistips-voor-wie-binnenkort-vertrekt-uit-de-denderstreek/",
-      "bron": "Dender Journaal",
-      "datum": "Tue, 10 Nov 2026 14:16:50 +0000",
-      "thema": "natuur"
-    },
-    {
-      "titel": "RegioDendermondePolitie Dendermonde krijgt vaker onschuldige telefoontjes over verdachte situaties \"Maar blijf vooral bellen\"vr 6 nov.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/06/mensen-waakzamer-verdachte-telefoontjes-politie-dendermonde/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-07T13:39:26.283629+00:00",
-      "thema": "veiligheid"
     }
   ],
   "weekly": [
     {
       "week": "2026-W40",
-      "aantal": 4
+      "aantal": 3
     },
     {
       "week": "2026-W41",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W48",
-      "aantal": 6
+      "aantal": 10
     }
   ]
 }
