@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-04T15:31:42.817935",
+  "gegenereerd": "2026-12-05T15:59:55.227777",
   "themas": [
     {
       "naam": "natuur",
@@ -18,16 +18,16 @@
       "aantal": 10
     },
     {
+      "naam": "cultuur",
+      "aantal": 9
+    },
+    {
       "naam": "algemeen",
       "aantal": 9
     },
     {
-      "naam": "cultuur",
-      "aantal": 8
-    },
-    {
       "naam": "veiligheid",
-      "aantal": 7
+      "aantal": 6
     },
     {
       "naam": "economie",
@@ -49,6 +49,13 @@
     }
   ],
   "recent": [
+    {
+      "titel": "RegioDendermondeJan Annemans werd blind, maar wint nu Lion-Francoutprijs als oprichter van scheepvaartmuseum Baasrode: \"Een bekroning\"vr 4 dec.",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/jan-annemans-scheepvaartmuseum-baasrode-prijs-lion-francout/",
+      "bron": "VRT NWS",
+      "datum": "2026-12-05T15:59:53.479950+00:00",
+      "thema": "cultuur"
+    },
     {
       "titel": "Opheffing tijdelijk onttrekkingsverbod voor alle onttrekkingszones van onbevaarbare waterlopen en publieke grachten",
       "url": "https://www.dendermonde.be/nieuws/opheffing-tijdelijk-onttrekkingsverbod-voor-alle-onttrekkingszones-van-onbevaarbare-waterlopen-en-pu",
@@ -391,20 +398,9 @@
       "bron": "Stad Dendermonde",
       "datum": "2026-11-13T14:59:28.113049+00:00",
       "thema": "politiek"
-    },
-    {
-      "titel": "Microsoftstoring verstoort dienstverlening",
-      "url": "https://www.dendermonde.be/nieuws/technische-problemen",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-13T14:59:28.113031+00:00",
-      "thema": "algemeen"
     }
   ],
   "weekly": [
-    {
-      "week": "2026-W40",
-      "aantal": 3
-    },
     {
       "week": "2026-W41",
       "aantal": 21
@@ -435,7 +431,7 @@
     },
     {
       "week": "2026-W48",
-      "aantal": 10
+      "aantal": 11
     }
   ]
 }
