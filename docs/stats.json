@@ -1,13 +1,13 @@
 {
-  "gegenereerd": "2026-12-06T16:01:48.180726",
+  "gegenereerd": "2026-12-07T20:22:46.169685",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 77
+      "aantal": 74
     },
     {
       "naam": "politiek",
-      "aantal": 25
+      "aantal": 27
     },
     {
       "naam": "mobiliteit",
@@ -19,7 +19,7 @@
     },
     {
       "naam": "algemeen",
-      "aantal": 9
+      "aantal": 10
     },
     {
       "naam": "cultuur",
@@ -27,7 +27,7 @@
     },
     {
       "naam": "veiligheid",
-      "aantal": 6
+      "aantal": 4
     },
     {
       "naam": "economie",
@@ -40,15 +40,36 @@
       "aantal": 102
     },
     {
-      "naam": "VRT NWS",
-      "aantal": 24
+      "naam": "Stad Dendermonde",
+      "aantal": 26
     },
     {
-      "naam": "Stad Dendermonde",
-      "aantal": 24
+      "naam": "VRT NWS",
+      "aantal": 20
     }
   ],
   "recent": [
+    {
+      "titel": "Stad Dendermonde ondertekent opnieuw convenant met Groep INTRO voor onderwijskansen van jongeren",
+      "url": "https://www.dendermonde.be/nieuws/stad-dendermonde-ondertekent-opnieuw-convenant-met-groep-intro-voor-onderwijskansen-van-jongeren",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-07T20:22:46.162858+00:00",
+      "thema": "politiek"
+    },
+    {
+      "titel": "Gemeenteraad en raad voor maatschappelijk welzijn op woensdag 9 december 2026",
+      "url": "https://www.dendermonde.be/nieuws/detail/608/gemeenteraad-en-raad-voor-maatschappelijk-welzijn-op-woensdag-9-december-2026",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-07T20:22:46.162853+00:00",
+      "thema": "politiek"
+    },
+    {
+      "titel": "Actrice Chris Lomme speelde ‘Geen oude vrouwtjes’ in woonzorgcentrum Aymonshof",
+      "url": "https://www.dendermonde.be/nieuws/actrice-chris-lomme-speelde-geen-oude-vrouwtjes-in-woonzorgcentrum-aymonshof",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-07T20:22:46.162828+00:00",
+      "thema": "algemeen"
+    },
     {
       "titel": "RegioDendermondeJan Annemans werd blind, maar wint nu Lion-Francoutprijs als oprichter van scheepvaartmuseum Baasrode: \"Een bekroning\"vr 4 dec.",
       "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/jan-annemans-scheepvaartmuseum-baasrode-prijs-lion-francout/",
@@ -377,27 +398,6 @@
       "bron": "VRT NWS",
       "datum": "2026-11-16T16:37:32.616133+00:00",
       "thema": "politiek"
-    },
-    {
-      "titel": "Vlaams Belang eist grondige herziening huishoudelijk reglement in Denderleeuw: “Controlerecht oppositie mag niet worden beknot”",
-      "url": "https://denderjournaal.be/vlaams-belang-eist-grondige-herziening-huishoudelijk-reglement-in-denderleeuw-controlerecht-oppositie-mag-niet-worden-beknot/",
-      "bron": "Dender Journaal",
-      "datum": "Sat, 14 Nov 2026 13:28:08 +0000",
-      "thema": "natuur"
-    },
-    {
-      "titel": "Denderleeuwse gemeenteraad verwerpt voorstel Vlaams Belang om lokale ondernemer jaarlijks in de bloemetjes te zetten.",
-      "url": "https://denderjournaal.be/denderleeuwse-gemeenteraad-verwerpt-voorstel-vlaams-belang-om-lokale-ondernemer-jaarlijks-in-de-bloemetjes-te-zetten/",
-      "bron": "Dender Journaal",
-      "datum": "Sat, 14 Nov 2026 13:38:21 +0000",
-      "thema": "politiek"
-    },
-    {
-      "titel": "Stadhuis kleurt blauw voor Wereld Diabetes Dag",
-      "url": "https://www.dendermonde.be/nieuws/stadhuis-in-het-blauw-voor-wereld-diabetes-dag",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-13T14:59:28.113049+00:00",
-      "thema": "politiek"
     }
   ],
   "weekly": [
@@ -432,6 +432,10 @@
     {
       "week": "2026-W48",
       "aantal": 11
+    },
+    {
+      "week": "2026-W49",
+      "aantal": 3
     }
   ]
 }
