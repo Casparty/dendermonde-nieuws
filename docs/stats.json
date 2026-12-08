@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-07T20:22:46.169685",
+  "gegenereerd": "2026-12-08T19:12:18.135713",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 74
+      "aantal": 76
     },
     {
       "naam": "politiek",
@@ -27,7 +27,7 @@
     },
     {
       "naam": "veiligheid",
-      "aantal": 4
+      "aantal": 3
     },
     {
       "naam": "economie",
@@ -37,7 +37,7 @@
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 102
+      "aantal": 104
     },
     {
       "naam": "Stad Dendermonde",
@@ -45,10 +45,24 @@
     },
     {
       "naam": "VRT NWS",
-      "aantal": 20
+      "aantal": 19
     }
   ],
   "recent": [
+    {
+      "titel": "FC Dender combineert kerstmarkt met inzamelactie voor kwetsbare gezinnen.",
+      "url": "https://denderjournaal.be/fc-dender-combineert-kerstmarkt-met-inzamelactie-voor-kwetsbare-gezinnen/",
+      "bron": "Dender Journaal",
+      "datum": "Tue, 08 Dec 2026 14:45:14 +0000",
+      "thema": "natuur"
+    },
+    {
+      "titel": "Marnixring Aalst Denderend Land brengt leven en werk van Anton van Wilderode onder de aandacht.",
+      "url": "https://denderjournaal.be/marnixring-aalst-denderend-land-brengt-leven-en-werk-van-anton-van-wilderode-onder-de-aandacht/",
+      "bron": "Dender Journaal",
+      "datum": "Tue, 08 Dec 2026 14:47:29 +0000",
+      "thema": "natuur"
+    },
     {
       "titel": "Stad Dendermonde ondertekent opnieuw convenant met Groep INTRO voor onderwijskansen van jongeren",
       "url": "https://www.dendermonde.be/nieuws/stad-dendermonde-ondertekent-opnieuw-convenant-met-groep-intro-voor-onderwijskansen-van-jongeren",
@@ -384,26 +398,12 @@
       "bron": "Stad Dendermonde",
       "datum": "2026-11-16T16:37:34.173255+00:00",
       "thema": "politiek"
-    },
-    {
-      "titel": "Energie21 Vlaamse gemeenten en steden bundelen krachten om vanaf 2050 te verwarmen zonder fossiele brandstoffen9 uur geleden",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/16/genk-hasselt-en-beringen-bundelen-krachten-om-vanaf-2050-te-verw/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-16T16:37:32.616238+00:00",
-      "thema": "veiligheid"
-    },
-    {
-      "titel": "RegioDendermondePapierfabriek mag nog 2 jaar PFAS lozen in de Dender, ondanks bezwaren van buurt en stad Dendermonde8 uur geleden",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/16/vpk-paper-afval-lozen-dender-oudegem-provincie/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-16T16:37:32.616133+00:00",
-      "thema": "politiek"
     }
   ],
   "weekly": [
     {
       "week": "2026-W41",
-      "aantal": 21
+      "aantal": 19
     },
     {
       "week": "2026-W42",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W49",
-      "aantal": 3
+      "aantal": 5
     }
   ]
 }
