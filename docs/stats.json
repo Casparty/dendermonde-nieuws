@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-08T19:12:18.135713",
+  "gegenereerd": "2026-12-09T21:54:30.007662",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 76
+      "aantal": 80
     },
     {
       "naam": "politiek",
@@ -37,18 +37,46 @@
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 104
+      "aantal": 106
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 26
+      "aantal": 27
     },
     {
       "naam": "VRT NWS",
-      "aantal": 19
+      "aantal": 20
     }
   ],
   "recent": [
+    {
+      "titel": "Stand van zaken rond afvalwaterproblematiek bij Verko in Dendermonde",
+      "url": "https://www.dendermonde.be/nieuws/stand-van-zaken-rond-afvalproblematiek-bij-verko-in-dendermonde",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-09T21:54:30.004071+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "RegioDendermondeVerko zet vrachtwagens in om ongezuiverd water af te voeren in Appels, nu vervuild water in natuurgebied loopt4 uur geleden",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/verko-vrachtwagen-afvalwater/",
+      "bron": "VRT NWS",
+      "datum": "2026-12-09T21:54:28.190910+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "Denderland Shopping Center maakt plaats voor nieuw bedrijvenpark met 23 KMO-units.",
+      "url": "https://denderjournaal.be/denderland-shopping-center-maakt-plaats-voor-nieuw-bedrijvenpark-met-23-kmo-units/",
+      "bron": "Dender Journaal",
+      "datum": "Wed, 09 Dec 2026 15:20:31 +0000",
+      "thema": "natuur"
+    },
+    {
+      "titel": "Verko zet tot negen vrachtwagens per dag in om vervuild afvalwater in Appels af te voeren.",
+      "url": "https://denderjournaal.be/verko-zet-tot-negen-vrachtwagens-per-dag-in-om-vervuild-afvalwater-in-appels-af-te-voeren/",
+      "bron": "Dender Journaal",
+      "datum": "Wed, 09 Dec 2026 21:52:08 +0000",
+      "thema": "natuur"
+    },
     {
       "titel": "FC Dender combineert kerstmarkt met inzamelactie voor kwetsbare gezinnen.",
       "url": "https://denderjournaal.be/fc-dender-combineert-kerstmarkt-met-inzamelactie-voor-kwetsbare-gezinnen/",
@@ -370,40 +398,12 @@
       "bron": "VRT NWS",
       "datum": "2026-11-17T16:34:50.994174+00:00",
       "thema": "veiligheid"
-    },
-    {
-      "titel": "RegioDendermondePapierfabriek mag nog 2 jaar PFAS lozen in de Dender, ondanks bezwaren van buurt en stad Dendermondema 16 nov.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/16/vpk-paper-afval-lozen-dender-oudegem-provincie/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-17T16:34:50.994121+00:00",
-      "thema": "politiek"
-    },
-    {
-      "titel": "RegioDendermondeDendermonde richt opnieuw winteropvang in voor daklozen in leegstaande sociale woningen3 uur geleden",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/17/tijdelijke-winteropvang-dendermonde-leegstaande-sociale-woningen/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-17T16:34:50.994045+00:00",
-      "thema": "natuur"
-    },
-    {
-      "titel": "Dendermonde opent opnieuw tijdelijke winteropvang voor dak- en thuislozen in leegstaande sociale woningen.",
-      "url": "https://denderjournaal.be/dendermonde-opent-opnieuw-tijdelijke-winteropvang-voor-dak-en-thuislozen-in-leegstaande-sociale-woningen/",
-      "bron": "Dender Journaal",
-      "datum": "Tue, 17 Nov 2026 14:50:39 +0000",
-      "thema": "natuur"
-    },
-    {
-      "titel": "Gemeenteraad en raad voor maatschappelijk welzijn op woensdag 18 november 2026",
-      "url": "https://www.dendermonde.be/nieuws/gemeenteraad-en-raad-voor-maatschappelijk-welzijn-op-woensdag-18-november-2026",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-16T16:37:34.173255+00:00",
-      "thema": "politiek"
     }
   ],
   "weekly": [
     {
       "week": "2026-W41",
-      "aantal": 19
+      "aantal": 16
     },
     {
       "week": "2026-W42",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W49",
-      "aantal": 5
+      "aantal": 9
     }
   ]
 }
