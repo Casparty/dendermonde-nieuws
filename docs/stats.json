@@ -1,13 +1,13 @@
 {
-  "gegenereerd": "2026-12-10T23:40:04.369789",
+  "gegenereerd": "2026-12-12T00:00:25.711204",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 82
+      "aantal": 83
     },
     {
       "naam": "politiek",
-      "aantal": 28
+      "aantal": 29
     },
     {
       "naam": "mobiliteit",
@@ -15,7 +15,7 @@
     },
     {
       "naam": "algemeen",
-      "aantal": 11
+      "aantal": 12
     },
     {
       "naam": "sport",
@@ -31,24 +31,52 @@
     },
     {
       "naam": "economie",
-      "aantal": 1
+      "aantal": 2
     }
   ],
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 106
+      "aantal": 107
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 29
+      "aantal": 31
     },
     {
       "naam": "VRT NWS",
-      "aantal": 22
+      "aantal": 23
     }
   ],
   "recent": [
+    {
+      "titel": "Doe mee aan de DOE-METER: wat denk jij over vrijwilligerswerk?",
+      "url": "https://www.dendermonde.be/nieuws/doe-meter",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-12T00:00:25.706699+00:00",
+      "thema": "economie"
+    },
+    {
+      "titel": "Gemeenteraad en raad voor maatschappelijk welzijn op woensdag 16 december 2026",
+      "url": "https://www.dendermonde.be/nieuws/detail/618/gemeenteraad-en-raad-voor-maatschappelijk-welzijn-op-woensdag-16-december-2026",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-12T00:00:25.706682+00:00",
+      "thema": "politiek"
+    },
+    {
+      "titel": "Justitie\"Ik hoorde mijn 2 kinderen gisteren nog\": Peter D'Hondt ontkracht hardnekkig verhaal achter zijn strenge imagodo 10 dec.",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/ere-politierechter-peter-dhondt/",
+      "bron": "VRT NWS",
+      "datum": "2026-12-12T00:00:23.727462+00:00",
+      "thema": "algemeen"
+    },
+    {
+      "titel": "Dendermonds IT-bedrijf Venerit viert tiende verjaardag met focus op cybersecurity en artificiële intelligentie.",
+      "url": "https://denderjournaal.be/dendermonds-it-bedrijf-venerit-viert-tiende-verjaardag-met-focus-op-cybersecurity-en-artificiele-intelligentie/",
+      "bron": "Dender Journaal",
+      "datum": "Fri, 11 Dec 2026 13:38:56 +0000",
+      "thema": "natuur"
+    },
     {
       "titel": "Dendermonde zet volgende stap naar duurzame toekomst voor haar kerken",
       "url": "https://www.dendermonde.be/nieuws/duurzame-toekomst-kerken",
@@ -370,40 +398,12 @@
       "bron": "VRT NWS",
       "datum": "2026-11-20T15:50:32.811711+00:00",
       "thema": "politiek"
-    },
-    {
-      "titel": "SamenlevingNa vraag om meer ondersteuning: veiligheidsteam en instrumentenkoffer moeten burgemeesters houvast geven bij overlast10 uur geleden",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/19/vlaanderen-veiligheidsteam-gemeenten-overlast-dendermonde/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-20T15:50:32.811633+00:00",
-      "thema": "politiek"
-    },
-    {
-      "titel": "RegioDendermondeWat zit er onder Dendermonde? 40 jaar opgravingen onthullen de middeleeuwse stadsgeschiedenis6 uur geleden",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/19/middeleeuwse-geschiedenis-dendermonde-verrassend/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-19T16:10:36.760951+00:00",
-      "thema": "politiek"
-    },
-    {
-      "titel": "Opheffing tijdelijk onttrekkingsverbod voor bepaalde onttrekkingszones van onbevaarbare waterlopen en publieke grachten",
-      "url": "https://www.dendermonde.be/nieuws/detail/594/opheffing-tijdelijk-onttrekkingsverbod-voor-bepaalde-onttrekkingszones-van-onbevaarbare-waterlopen-e",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-18T16:03:26.302814+00:00",
-      "thema": "natuur"
-    },
-    {
-      "titel": "RegioDendermondeDendermonde richt opnieuw winteropvang in voor daklozen in leegstaande sociale woningendi 17 nov.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/17/tijdelijke-winteropvang-dendermonde-leegstaande-sociale-woningen/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-18T16:03:24.600224+00:00",
-      "thema": "natuur"
     }
   ],
   "weekly": [
     {
       "week": "2026-W41",
-      "aantal": 13
+      "aantal": 7
     },
     {
       "week": "2026-W42",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W49",
-      "aantal": 13
+      "aantal": 17
     }
   ]
 }
