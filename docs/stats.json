@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-13T22:26:38.289107",
+  "gegenereerd": "2026-12-15T02:59:43.398175",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 83
+      "aantal": 86
     },
     {
       "naam": "politiek",
@@ -14,11 +14,11 @@
       "aantal": 14
     },
     {
-      "naam": "algemeen",
-      "aantal": 11
+      "naam": "sport",
+      "aantal": 10
     },
     {
-      "naam": "sport",
+      "naam": "algemeen",
       "aantal": 10
     },
     {
@@ -37,7 +37,7 @@
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 107
+      "aantal": 108
     },
     {
       "naam": "Stad Dendermonde",
@@ -45,10 +45,38 @@
     },
     {
       "naam": "VRT NWS",
-      "aantal": 23
+      "aantal": 24
     }
   ],
   "recent": [
+    {
+      "titel": "Vernieuwde groene kleuterspeelplaats bij stedelijke basisschool De Schakel",
+      "url": "https://www.dendermonde.be/nieuws/vernieuwde-groene-kleuterspeelplaats-bij-stedelijke-basisschool-de-schakel",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-15T02:59:43.394086+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "Dendermonde schittert: doe mee en stem op je favoriete inzendingen!",
+      "url": "https://www.dendermonde.be/nieuws/dendermonde-schittert",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-15T02:59:43.394069+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "De mensen van 2026\"Al 100 keer gezegd dat ik geen goud heb meegenomen\": hoe gaat het nu met Kobe na de goudvondst in Dendermonde?ma 14 dec.",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/eindejaar-terugblik-mensen-van-2026-kobe-goudschat-dendermonde-9/",
+      "bron": "VRT NWS",
+      "datum": "2026-12-15T02:59:41.264184+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "Lokaal Bestuur Denderleeuw past meerjarenplan aan en blijft investeren in de toekomst.",
+      "url": "https://denderjournaal.be/lokaal-bestuur-denderleeuw-past-meerjarenplan-aan-en-blijft-investeren-in-de-toekomst/",
+      "bron": "Dender Journaal",
+      "datum": "Mon, 14 Dec 2026 15:35:50 +0000",
+      "thema": "politiek"
+    },
     {
       "titel": "Doe mee aan de DOE-METER: wat denk jij over vrijwilligerswerk?",
       "url": "https://www.dendermonde.be/nieuws/doe-meter",
@@ -370,44 +398,12 @@
       "bron": "VRT NWS",
       "datum": "2026-11-21T14:59:58.157122+00:00",
       "thema": "politiek"
-    },
-    {
-      "titel": "Dendermonde lanceert nieuwe projectsubsidie voor sociale initiatieven",
-      "url": "https://www.dendermonde.be/nieuws/dendermonde-lanceert-nieuwe-projectsubsidie-voor-sociale-initiatieven",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-20T15:50:34.482115+00:00",
-      "thema": "natuur"
-    },
-    {
-      "titel": "Nieuwe stap voor sporthal Grembergen",
-      "url": "https://www.dendermonde.be/nieuws/nieuwe-stap-voor-sporthal-grembergen",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-20T15:50:34.482111+00:00",
-      "thema": "sport"
-    },
-    {
-      "titel": "Opgelet, marktbezoekers! De marktkramen op de Grote Markt verhuizen.",
-      "url": "https://www.dendermonde.be/nieuws/opgelet-marktbezoekers",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-20T15:50:34.482088+00:00",
-      "thema": "economie"
-    },
-    {
-      "titel": "RegioDendermondeWat zit er onder Dendermonde? 40 jaar opgravingen onthullen de middeleeuwse stadsgeschiedenisdo 19 nov.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/19/middeleeuwse-geschiedenis-dendermonde-verrassend/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-20T15:50:32.811711+00:00",
-      "thema": "politiek"
     }
   ],
   "weekly": [
     {
-      "week": "2026-W41",
-      "aantal": 1
-    },
-    {
       "week": "2026-W42",
-      "aantal": 16
+      "aantal": 12
     },
     {
       "week": "2026-W43",
@@ -436,6 +432,10 @@
     {
       "week": "2026-W49",
       "aantal": 17
+    },
+    {
+      "week": "2026-W50",
+      "aantal": 4
     }
   ]
 }
