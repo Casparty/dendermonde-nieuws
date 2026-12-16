@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-16T02:43:19.238897",
+  "gegenereerd": "2026-12-16T17:41:04.976634",
   "themas": [
     {
       "naam": "natuur",
@@ -14,11 +14,11 @@
       "aantal": 14
     },
     {
-      "naam": "sport",
-      "aantal": 10
+      "naam": "algemeen",
+      "aantal": 11
     },
     {
-      "naam": "algemeen",
+      "naam": "sport",
       "aantal": 10
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 30
+      "aantal": 31
     },
     {
       "naam": "VRT NWS",
@@ -49,6 +49,13 @@
     }
   ],
   "recent": [
+    {
+      "titel": "Groot gelijk dat je er iets van zegt!",
+      "url": "https://www.dendermonde.be/nieuws/groot-gelijk-dat-je-er-iets-van-zegt",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-16T17:41:04.959619+00:00",
+      "thema": "algemeen"
+    },
     {
       "titel": "Vernieuwde groene kleuterspeelplaats bij stedelijke basisschool De Schakel",
       "url": "https://www.dendermonde.be/nieuws/vernieuwde-groene-kleuterspeelplaats-bij-stedelijke-basisschool-de-schakel",
@@ -391,13 +398,6 @@
       "bron": "VRT NWS",
       "datum": "2026-11-23T18:52:08.016532+00:00",
       "thema": "sport"
-    },
-    {
-      "titel": "SamenlevingNa vraag om meer ondersteuning: veiligheidsteam en instrumentenkoffer moeten burgemeesters houvast geven bij overlastvr 20 nov.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/19/vlaanderen-veiligheidsteam-gemeenten-overlast-dendermonde/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-21T14:59:58.157122+00:00",
-      "thema": "politiek"
     }
   ],
   "weekly": [
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W50",
-      "aantal": 4
+      "aantal": 5
     }
   ]
 }
