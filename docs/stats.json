@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-16T17:41:04.976634",
+  "gegenereerd": "2026-12-17T13:53:58.627103",
   "themas": [
     {
       "naam": "natuur",
@@ -7,15 +7,15 @@
     },
     {
       "naam": "politiek",
-      "aantal": 29
+      "aantal": 28
     },
     {
       "naam": "mobiliteit",
-      "aantal": 14
+      "aantal": 15
     },
     {
       "naam": "algemeen",
-      "aantal": 11
+      "aantal": 12
     },
     {
       "naam": "sport",
@@ -27,7 +27,7 @@
     },
     {
       "naam": "veiligheid",
-      "aantal": 3
+      "aantal": 2
     },
     {
       "naam": "economie",
@@ -37,18 +37,39 @@
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 108
+      "aantal": 109
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 31
+      "aantal": 32
     },
     {
       "naam": "VRT NWS",
-      "aantal": 24
+      "aantal": 22
     }
   ],
   "recent": [
+    {
+      "titel": "ViewMasters 2027 brengt streetart naar Grembergen",
+      "url": "https://www.dendermonde.be/nieuws/viewmasters-2027-brengt-streetart-naar-grembergen",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-17T13:53:58.624064+00:00",
+      "thema": "algemeen"
+    },
+    {
+      "titel": "Stad Dendermonde investeert in duurzaamheid en veiligheid in Cultuurhuis Belgica dankzij Vlaamse subsidie",
+      "url": "https://www.dendermonde.be/nieuws/stad-dendermonde-investeert-in-duurzaamheid-en-veiligheid-in-cultuurhuis-belgica-dankzij-vlaamse-sub",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-17T13:53:58.624049+00:00",
+      "thema": "politiek"
+    },
+    {
+      "titel": "Kerstmarkt zorgt voor verkeershinder in Denderleeuw: Dorp wordt dagenlang afgesloten.",
+      "url": "https://denderjournaal.be/kerstmarkt-zorgt-voor-verkeershinder-in-denderleeuw-dorp-wordt-dagenlang-afgesloten/",
+      "bron": "Dender Journaal",
+      "datum": "Thu, 17 Dec 2026 10:02:35 +0000",
+      "thema": "mobiliteit"
+    },
     {
       "titel": "Groot gelijk dat je er iets van zegt!",
       "url": "https://www.dendermonde.be/nieuws/groot-gelijk-dat-je-er-iets-van-zegt",
@@ -377,33 +398,12 @@
       "bron": "Stad Dendermonde",
       "datum": "2026-11-24T18:28:29.461027+00:00",
       "thema": "algemeen"
-    },
-    {
-      "titel": "RegioHamme3 Oost-Vlaamse karateka’s zijn wereldkampioen teamkata: \"Het vraagt enorm veel training\"ma 23 nov.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/wereldkampioen-teamkata-hamme-grembergen-moerzeke/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-24T18:28:28.170704+00:00",
-      "thema": "sport"
-    },
-    {
-      "titel": "Oranje broodzakken in de regio Dendermonde: Zonta zegt NEE tegen geweld op vrouwen.",
-      "url": "https://denderjournaal.be/oranje-broodzakken-in-de-regio-dendermonde-zonta-zegt-nee-tegen-geweld-op-vrouwen/",
-      "bron": "Dender Journaal",
-      "datum": "Tue, 24 Nov 2026 15:48:18 +0000",
-      "thema": "natuur"
-    },
-    {
-      "titel": "RegioHamme3 Oost-Vlaamse karateka’s zijn wereldkampioen teamkata: \"Het vraagt enorm veel training\"9 uur geleden",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/wereldkampioen-teamkata-hamme-grembergen-moerzeke/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-23T18:52:08.016532+00:00",
-      "thema": "sport"
     }
   ],
   "weekly": [
     {
       "week": "2026-W42",
-      "aantal": 9
+      "aantal": 8
     },
     {
       "week": "2026-W43",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W50",
-      "aantal": 5
+      "aantal": 8
     }
   ]
 }
