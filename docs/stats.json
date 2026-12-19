@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-18T13:30:43.933270",
+  "gegenereerd": "2026-12-19T12:52:45.870830",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 84
+      "aantal": 82
     },
     {
       "naam": "politiek",
@@ -23,7 +23,7 @@
     },
     {
       "naam": "cultuur",
-      "aantal": 7
+      "aantal": 8
     },
     {
       "naam": "economie",
@@ -41,7 +41,7 @@
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 30
+      "aantal": 29
     },
     {
       "naam": "VRT NWS",
@@ -49,6 +49,13 @@
     }
   ],
   "recent": [
+    {
+      "titel": "RegioDendermondeDendermonde renoveert toneeltoren en theaterzaal van cultuurcentrum Belgicavr 18 dec.",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cc-belgica-dendermonde-renovatie-theaterzaal/",
+      "bron": "VRT NWS",
+      "datum": "2026-12-19T12:52:44.349307+00:00",
+      "thema": "cultuur"
+    },
     {
       "titel": "ViewMasters 2027 brengt streetart naar Grembergen",
       "url": "https://www.dendermonde.be/nieuws/viewmasters-2027-brengt-streetart-naar-grembergen",
@@ -391,19 +398,12 @@
       "bron": "Stad Dendermonde",
       "datum": "2026-11-24T18:28:29.461048+00:00",
       "thema": "natuur"
-    },
-    {
-      "titel": "Open Call: bouw mee aan een mediawijze M@kerstrap in de bib",
-      "url": "https://www.dendermonde.be/nieuws/open-call-bouw-mee-aan-een-mediawijze-m-kerstrap-in-de-bib",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-24T18:28:29.461027+00:00",
-      "thema": "algemeen"
     }
   ],
   "weekly": [
     {
       "week": "2026-W42",
-      "aantal": 5
+      "aantal": 1
     },
     {
       "week": "2026-W43",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W50",
-      "aantal": 8
+      "aantal": 9
     }
   ]
 }
