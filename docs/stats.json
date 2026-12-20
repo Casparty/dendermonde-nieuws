@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-19T12:52:45.870830",
+  "gegenereerd": "2026-12-20T12:58:00.573176",
   "themas": [
     {
       "naam": "natuur",
@@ -7,7 +7,7 @@
     },
     {
       "naam": "politiek",
-      "aantal": 27
+      "aantal": 26
     },
     {
       "naam": "mobiliteit",
@@ -23,7 +23,7 @@
     },
     {
       "naam": "cultuur",
-      "aantal": 8
+      "aantal": 9
     },
     {
       "naam": "economie",
@@ -49,6 +49,13 @@
     }
   ],
   "recent": [
+    {
+      "titel": "RegioDendermondeAfvalophaler Verko voorziet 18 extra glasbollen om feestperiode op te vangenza 19 dec.",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/afval-glas-feestdagen-glasbollen-overlast-verko/",
+      "bron": "VRT NWS",
+      "datum": "2026-12-20T12:57:58.602256+00:00",
+      "thema": "cultuur"
+    },
     {
       "titel": "RegioDendermondeDendermonde renoveert toneeltoren en theaterzaal van cultuurcentrum Belgicavr 18 dec.",
       "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cc-belgica-dendermonde-renovatie-theaterzaal/",
@@ -391,13 +398,6 @@
       "bron": "VRT NWS",
       "datum": "2026-11-25T17:42:26.072364+00:00",
       "thema": "natuur"
-    },
-    {
-      "titel": "Dendermonde toont solidariteit in de strijd tegen geweld op vrouwen",
-      "url": "https://www.dendermonde.be/nieuws/dendermonde-toont-solidariteit-in-de-strijd-tegen-geweld-op-vrouwen",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-24T18:28:29.461048+00:00",
-      "thema": "natuur"
     }
   ],
   "weekly": [
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W50",
-      "aantal": 9
+      "aantal": 10
     }
   ]
 }
