@@ -1,54 +1,68 @@
 {
-  "gegenereerd": "2026-12-20T12:58:00.573176",
+  "gegenereerd": "2026-12-21T16:28:10.198084",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 82
+      "aantal": 81
     },
     {
       "naam": "politiek",
-      "aantal": 26
+      "aantal": 24
     },
     {
       "naam": "mobiliteit",
-      "aantal": 15
+      "aantal": 16
     },
     {
       "naam": "algemeen",
       "aantal": 12
     },
     {
-      "naam": "sport",
+      "naam": "cultuur",
       "aantal": 10
     },
     {
-      "naam": "cultuur",
+      "naam": "sport",
       "aantal": 9
     },
     {
-      "naam": "economie",
-      "aantal": 2
+      "naam": "veiligheid",
+      "aantal": 1
     },
     {
-      "naam": "veiligheid",
+      "naam": "economie",
       "aantal": 1
     }
   ],
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 109
+      "aantal": 110
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 29
+      "aantal": 27
     },
     {
       "naam": "VRT NWS",
-      "aantal": 19
+      "aantal": 17
     }
   ],
   "recent": [
+    {
+      "titel": "Samen voor een veilig en diervriendelijk eindejaarsfeest zonder vuurwerk",
+      "url": "https://www.dendermonde.be/nieuws/knal-het-nieuwe-jaar-in-zonder-vuurwerk",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-21T16:28:10.193053+00:00",
+      "thema": "cultuur"
+    },
+    {
+      "titel": "Denderleeuw helpt ouders en kinderen op weg naar de eerste schooldag en het secundair onderwijs.",
+      "url": "https://denderjournaal.be/denderleeuw-helpt-ouders-en-kinderen-op-weg-naar-de-eerste-schooldag-en-het-secundair-onderwijs/",
+      "bron": "Dender Journaal",
+      "datum": "Mon, 21 Dec 2026 15:12:04 +0000",
+      "thema": "mobiliteit"
+    },
     {
       "titel": "RegioDendermondeAfvalophaler Verko voorziet 18 extra glasbollen om feestperiode op te vangenza 19 dec.",
       "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/afval-glas-feestdagen-glasbollen-overlast-verko/",
@@ -384,27 +398,9 @@
       "bron": "VRT NWS",
       "datum": "2026-11-26T17:25:59.884849+00:00",
       "thema": "natuur"
-    },
-    {
-      "titel": "Gratis lezing over cyberveiligheid: laat je geen ha(c)k zetten!",
-      "url": "https://www.dendermonde.be/nieuws/gratis-lezing-over-cyberveiligheid-laat-je-geen-ha-c-k-zetten",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-25T17:42:27.416404+00:00",
-      "thema": "algemeen"
-    },
-    {
-      "titel": "RegioDendermonde\"Geurkaarsen bij het eten\": inwoners van Appels kampen met indringende rioolgeur van afvalwaterlozingen door Verko2 uur geleden",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/verko-geurhinder-appels-dendermonde-afvalwater-lozen/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-25T17:42:26.072364+00:00",
-      "thema": "natuur"
     }
   ],
   "weekly": [
-    {
-      "week": "2026-W42",
-      "aantal": 1
-    },
     {
       "week": "2026-W43",
       "aantal": 17
@@ -436,6 +432,10 @@
     {
       "week": "2026-W50",
       "aantal": 10
+    },
+    {
+      "week": "2026-W51",
+      "aantal": 2
     }
   ]
 }
