@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-21T16:28:10.198084",
+  "gegenereerd": "2026-12-22T14:43:08.690125",
   "themas": [
     {
       "naam": "natuur",
@@ -7,7 +7,7 @@
     },
     {
       "naam": "politiek",
-      "aantal": 24
+      "aantal": 23
     },
     {
       "naam": "mobiliteit",
@@ -45,7 +45,7 @@
     },
     {
       "naam": "VRT NWS",
-      "aantal": 17
+      "aantal": 16
     }
   ],
   "recent": [
@@ -403,7 +403,7 @@
   "weekly": [
     {
       "week": "2026-W43",
-      "aantal": 17
+      "aantal": 14
     },
     {
       "week": "2026-W44",
