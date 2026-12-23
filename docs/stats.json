@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-22T14:43:08.690125",
+  "gegenereerd": "2026-12-23T14:31:07.594322",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 81
+      "aantal": 82
     },
     {
       "naam": "politiek",
@@ -11,7 +11,7 @@
     },
     {
       "naam": "mobiliteit",
-      "aantal": 16
+      "aantal": 17
     },
     {
       "naam": "algemeen",
@@ -37,11 +37,11 @@
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 110
+      "aantal": 111
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 27
+      "aantal": 28
     },
     {
       "naam": "VRT NWS",
@@ -49,6 +49,20 @@
     }
   ],
   "recent": [
+    {
+      "titel": "Wegen en Verkeer rooit zieke bomen langs N41",
+      "url": "https://www.dendermonde.be/nieuws/wegen-en-verkeer-rooit-zieke-bomen-langs-n41",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-23T14:31:07.589583+00:00",
+      "thema": "mobiliteit"
+    },
+    {
+      "titel": "Denderleeuw legt samenscholingsverbod en identiteitscontroles op in stationsomgeving.",
+      "url": "https://denderjournaal.be/denderleeuw-legt-samenscholingsverbod-en-identiteitscontroles-op-in-stationsomgeving/",
+      "bron": "Dender Journaal",
+      "datum": "Tue, 22 Dec 2026 19:04:41 +0000",
+      "thema": "natuur"
+    },
     {
       "titel": "Samen voor een veilig en diervriendelijk eindejaarsfeest zonder vuurwerk",
       "url": "https://www.dendermonde.be/nieuws/knal-het-nieuwe-jaar-in-zonder-vuurwerk",
@@ -384,26 +398,12 @@
       "bron": "VRT NWS",
       "datum": "2026-11-27T17:04:48.103378+00:00",
       "thema": "algemeen"
-    },
-    {
-      "titel": "Cyberincident bij externe ICT-dienstverlener: wees extra waakzaam",
-      "url": "https://www.dendermonde.be/nieuws/cyberincident-recyclageparken",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-26T17:26:01.732870+00:00",
-      "thema": "algemeen"
-    },
-    {
-      "titel": "RegioDendermonde\"Geurkaarsen bij het eten\": inwoners van Appels kampen met indringende rioolgeur van afvalwaterlozingen door Verkowo 25 nov.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/verko-geurhinder-appels-dendermonde-afvalwater-lozen/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-26T17:25:59.884849+00:00",
-      "thema": "natuur"
     }
   ],
   "weekly": [
     {
       "week": "2026-W43",
-      "aantal": 14
+      "aantal": 9
     },
     {
       "week": "2026-W44",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W51",
-      "aantal": 2
+      "aantal": 4
     }
   ]
 }
