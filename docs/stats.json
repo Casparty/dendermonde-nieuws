@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-23T14:31:07.594322",
+  "gegenereerd": "2026-12-24T14:31:52.891188",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 82
+      "aantal": 83
     },
     {
       "naam": "politiek",
@@ -15,7 +15,7 @@
     },
     {
       "naam": "algemeen",
-      "aantal": 12
+      "aantal": 13
     },
     {
       "naam": "cultuur",
@@ -23,7 +23,7 @@
     },
     {
       "naam": "sport",
-      "aantal": 9
+      "aantal": 8
     },
     {
       "naam": "veiligheid",
@@ -37,18 +37,32 @@
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 111
+      "aantal": 112
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 28
+      "aantal": 29
     },
     {
       "naam": "VRT NWS",
-      "aantal": 16
+      "aantal": 15
     }
   ],
   "recent": [
+    {
+      "titel": "Carnaval voor iedereen",
+      "url": "https://www.dendermonde.be/nieuws/carnaval",
+      "bron": "Stad Dendermonde",
+      "datum": "2026-12-24T14:31:52.886880+00:00",
+      "thema": "algemeen"
+    },
+    {
+      "titel": "Vuurshow op de Dender in Geraardsbergen geannuleerd om veiligheidsredenen.",
+      "url": "https://denderjournaal.be/vuurshow-op-de-dender-in-geraardsbergen-geannuleerd-om-veiligheidsredenen/",
+      "bron": "Dender Journaal",
+      "datum": "Thu, 24 Dec 2026 12:42:48 +0000",
+      "thema": "natuur"
+    },
     {
       "titel": "Wegen en Verkeer rooit zieke bomen langs N41",
       "url": "https://www.dendermonde.be/nieuws/wegen-en-verkeer-rooit-zieke-bomen-langs-n41",
@@ -384,26 +398,12 @@
       "bron": "Stad Dendermonde",
       "datum": "2026-11-27T17:04:49.570168+00:00",
       "thema": "natuur"
-    },
-    {
-      "titel": "Noodlozing afvalintercommunale Verko",
-      "url": "https://www.dendermonde.be/nieuws/noodlozing-afvalintercommunale-verko",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-27T17:04:49.570075+00:00",
-      "thema": "algemeen"
-    },
-    {
-      "titel": "RegioAppelsVerko moet noodlozingen in Appels stoppen: \"Geen vergunning en onaanvaardbare geurhinder\"5 uur geleden",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/verko-moet-stoppen-met-lozen-ongezuiverd-afvalwater-in-riolen-st/",
-      "bron": "VRT NWS",
-      "datum": "2026-11-27T17:04:48.103378+00:00",
-      "thema": "algemeen"
     }
   ],
   "weekly": [
     {
       "week": "2026-W43",
-      "aantal": 9
+      "aantal": 8
     },
     {
       "week": "2026-W44",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W51",
-      "aantal": 4
+      "aantal": 6
     }
   ]
 }
