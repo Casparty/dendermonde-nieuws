@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-26T13:53:41.538993",
+  "gegenereerd": "2026-12-27T14:06:53.227849",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 81
+      "aantal": 80
     },
     {
       "naam": "politiek",
@@ -14,11 +14,11 @@
       "aantal": 17
     },
     {
-      "naam": "algemeen",
+      "naam": "cultuur",
       "aantal": 11
     },
     {
-      "naam": "cultuur",
+      "naam": "algemeen",
       "aantal": 10
     },
     {
@@ -37,18 +37,25 @@
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 112
+      "aantal": 113
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 26
+      "aantal": 25
     },
     {
       "naam": "VRT NWS",
-      "aantal": 13
+      "aantal": 12
     }
   ],
   "recent": [
+    {
+      "titel": "Cédan Van den Broeck brengt met ‘The First Rave’ een nieuw elektronisch muziekfeest naar Dendermonde.",
+      "url": "https://denderjournaal.be/cedan-van-den-broeck-brengt-met-the-first-rave-een-nieuw-elektronisch-muziekfeest-naar-dendermonde/",
+      "bron": "Dender Journaal",
+      "datum": "Sun, 27 Dec 2026 12:07:06 +0000",
+      "thema": "cultuur"
+    },
     {
       "titel": "Carnaval voor iedereen",
       "url": "https://www.dendermonde.be/nieuws/carnaval",
@@ -391,13 +398,6 @@
       "bron": "Stad Dendermonde",
       "datum": "2026-11-27T17:04:49.570176+00:00",
       "thema": "natuur"
-    },
-    {
-      "titel": "Vlaamse steun voor 2 Blue Deal-projecten in Dendermonde",
-      "url": "https://www.dendermonde.be/nieuws/vlaamse-steun-voor-2-blue-deal-projecten-in-dendermonde",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-27T17:04:49.570168+00:00",
-      "thema": "natuur"
     }
   ],
   "weekly": [
@@ -431,7 +431,7 @@
     },
     {
       "week": "2026-W51",
-      "aantal": 6
+      "aantal": 7
     }
   ]
 }
