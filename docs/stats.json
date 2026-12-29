@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-28T17:23:50.411109",
+  "gegenereerd": "2026-12-29T15:31:05.396878",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 81
+      "aantal": 82
     },
     {
       "naam": "politiek",
@@ -11,18 +11,18 @@
     },
     {
       "naam": "mobiliteit",
-      "aantal": 17
+      "aantal": 18
     },
     {
       "naam": "cultuur",
       "aantal": 11
     },
     {
-      "naam": "algemeen",
-      "aantal": 8
+      "naam": "sport",
+      "aantal": 7
     },
     {
-      "naam": "sport",
+      "naam": "algemeen",
       "aantal": 7
     },
     {
@@ -37,7 +37,7 @@
   "bronnen": [
     {
       "naam": "Dender Journaal",
-      "aantal": 116
+      "aantal": 117
     },
     {
       "naam": "Stad Dendermonde",
@@ -49,6 +49,20 @@
     }
   ],
   "recent": [
+    {
+      "titel": "50 jaar fusie50 jaar na fusie met Dendermonde blijft dorpsvlag van Baasrode zoek: \"Door eeuwenoude vete gestolen\"ma 28 dec.",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/baasrode-50-jaar-fusie-dendermonde/",
+      "bron": "VRT NWS",
+      "datum": "2026-12-29T15:31:03.871008+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "Dender Journaal blikt dankbaar terug op 2026: meer dan een half miljoen bezoekers vonden de weg naar het nieuws van hier!",
+      "url": "https://denderjournaal.be/dender-journaal-blikt-dankbaar-terug-op-2026-meer-dan-een-half-miljoen-bezoekers-vonden-de-weg-naar-het-nieuws-van-hier/",
+      "bron": "Dender Journaal",
+      "datum": "Tue, 29 Dec 2026 10:26:14 +0000",
+      "thema": "mobiliteit"
+    },
     {
       "titel": "Carnaval in Baasrode en Dendermonde in februari 2027",
       "url": "https://www.dendermonde.be/nieuws/carnaval",
@@ -384,26 +398,12 @@
       "bron": "Stad Dendermonde",
       "datum": "2026-12-02T03:47:29.085166+00:00",
       "thema": "politiek"
-    },
-    {
-      "titel": "Knipperhoek in Denderhoutem maakt zich op voor derde editie van ludieke Bibbercross.",
-      "url": "https://denderjournaal.be/knipperhoek-in-denderhoutem-maakt-zich-op-voor-derde-editie-van-ludieke-bibbercross/",
-      "bron": "Dender Journaal",
-      "datum": "Tue, 01 Dec 2026 22:22:54 +0000",
-      "thema": "natuur"
-    },
-    {
-      "titel": "‘t Meiske van d’ Dender strijkt neer in Dendermonde",
-      "url": "https://www.dendermonde.be/nieuws/t-meiske-van-d-dender-strijkt-neer-in-dendermonde",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-11-30T19:50:18.332319+00:00",
-      "thema": "natuur"
     }
   ],
   "weekly": [
     {
       "week": "2026-W44",
-      "aantal": 12
+      "aantal": 11
     },
     {
       "week": "2026-W45",
@@ -435,7 +435,7 @@
     },
     {
       "week": "2026-W52",
-      "aantal": 5
+      "aantal": 7
     }
   ]
 }
