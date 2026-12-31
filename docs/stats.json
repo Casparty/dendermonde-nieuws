@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-30T14:48:22.745810",
+  "gegenereerd": "2026-12-31T14:59:09.601422",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 82
+      "aantal": 81
     },
     {
       "naam": "politiek",
@@ -41,7 +41,7 @@
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 22
+      "aantal": 21
     },
     {
       "naam": "VRT NWS",
@@ -403,7 +403,7 @@
   "weekly": [
     {
       "week": "2026-W44",
-      "aantal": 9
+      "aantal": 8
     },
     {
       "week": "2026-W45",
