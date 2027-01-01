@@ -1,9 +1,9 @@
 {
-  "gegenereerd": "2026-12-31T14:59:09.601422",
+  "gegenereerd": "2027-01-01T15:29:01.904083",
   "themas": [
     {
       "naam": "natuur",
-      "aantal": 81
+      "aantal": 85
     },
     {
       "naam": "politiek",
@@ -11,19 +11,19 @@
     },
     {
       "naam": "mobiliteit",
-      "aantal": 18
+      "aantal": 19
     },
     {
       "naam": "cultuur",
-      "aantal": 11
-    },
-    {
-      "naam": "sport",
-      "aantal": 7
+      "aantal": 14
     },
     {
       "naam": "algemeen",
-      "aantal": 7
+      "aantal": 9
+    },
+    {
+      "naam": "sport",
+      "aantal": 8
     },
     {
       "naam": "veiligheid",
@@ -40,15 +40,92 @@
       "aantal": 117
     },
     {
-      "naam": "Stad Dendermonde",
-      "aantal": 21
+      "naam": "VRT NWS",
+      "aantal": 23
     },
     {
-      "naam": "VRT NWS",
-      "aantal": 12
+      "naam": "Stad Dendermonde",
+      "aantal": 21
     }
   ],
   "recent": [
+    {
+      "titel": "RegioHamme3 Oost-Vlaamse karateka’s zijn wereldkampioen teamkata: \"Het vraagt enorm veel training\"ma 23 nov. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/wereldkampioen-teamkata-hamme-grembergen-moerzeke/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408897+00:00",
+      "thema": "sport"
+    },
+    {
+      "titel": "RegioDendermonde\"Geurkaarsen bij het eten\": inwoners van Appels kampen met indringende rioolgeur van afvalwaterlozingen door Verkowo 25 nov. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/verko-geurhinder-appels-dendermonde-afvalwater-lozen/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408861+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "RegioAppelsVerko moet noodlozingen in Appels stoppen: \"Geen vergunning en onaanvaardbare geurhinder\"vr 27 nov. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/verko-moet-stoppen-met-lozen-ongezuiverd-afvalwater-in-riolen-st/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408825+00:00",
+      "thema": "algemeen"
+    },
+    {
+      "titel": "RegioMeiseOnbekende gooit grote steen op wagen van Jens op snelweg in Meise: \"Seconde later en hij zat door voorruit\"do 3 dec. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/meise-steen-a12-bestelwagen-bluts-gooier/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408787+00:00",
+      "thema": "mobiliteit"
+    },
+    {
+      "titel": "RegioDendermondeJan Annemans werd blind, maar wint nu Lion-Francoutprijs als oprichter van scheepvaartmuseum Baasrode: \"Een bekroning\"vr 4 dec. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/jan-annemans-scheepvaartmuseum-baasrode-prijs-lion-francout/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408750+00:00",
+      "thema": "cultuur"
+    },
+    {
+      "titel": "RegioDendermondeVerko zet vrachtwagens in om ongezuiverd water af te voeren in Appels, nu vervuild water in natuurgebied looptwo 9 dec. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/verko-vrachtwagen-afvalwater/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408713+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "Justitie\"Ik hoorde mijn 2 kinderen gisteren nog\": Peter D'Hondt ontkracht hardnekkig verhaal achter zijn strenge imagodo 10 dec. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/08/ere-politierechter-peter-dhondt/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408676+00:00",
+      "thema": "algemeen"
+    },
+    {
+      "titel": "De mensen van 2026\"Al 100 keer gezegd dat ik geen goud heb meegenomen\": hoe gaat het nu met Kobe na de goudvondst in Dendermonde?ma 14 dec. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/eindejaar-terugblik-mensen-van-2026-kobe-goudschat-dendermonde-9/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408640+00:00",
+      "thema": "natuur"
+    },
+    {
+      "titel": "RegioDendermondeDendermonde renoveert toneeltoren en theaterzaal van cultuurcentrum Belgicavr 18 dec. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cc-belgica-dendermonde-renovatie-theaterzaal/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408602+00:00",
+      "thema": "cultuur"
+    },
+    {
+      "titel": "RegioDendermondeAfvalophaler Verko voorziet 18 extra glasbollen om feestperiode op te vangenza 19 dec. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/afval-glas-feestdagen-glasbollen-overlast-verko/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408559+00:00",
+      "thema": "cultuur"
+    },
+    {
+      "titel": "50 jaar fusie50 jaar na fusie met Dendermonde blijft dorpsvlag van Baasrode zoek: \"Door eeuwenoude vete gestolen\"ma 28 dec. 2026",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/baasrode-50-jaar-fusie-dendermonde/",
+      "bron": "VRT NWS",
+      "datum": "2027-01-01T15:29:00.408466+00:00",
+      "thema": "natuur"
+    },
     {
       "titel": "50 jaar fusie50 jaar na fusie met Dendermonde blijft dorpsvlag van Baasrode zoek: \"Door eeuwenoude vete gestolen\"ma 28 dec.",
       "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/baasrode-50-jaar-fusie-dendermonde/",
@@ -321,89 +398,12 @@
       "bron": "Stad Dendermonde",
       "datum": "2026-12-07T20:22:46.162858+00:00",
       "thema": "politiek"
-    },
-    {
-      "titel": "Gemeenteraad en raad voor maatschappelijk welzijn op woensdag 9 december 2026",
-      "url": "https://www.dendermonde.be/nieuws/detail/608/gemeenteraad-en-raad-voor-maatschappelijk-welzijn-op-woensdag-9-december-2026",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-12-07T20:22:46.162853+00:00",
-      "thema": "politiek"
-    },
-    {
-      "titel": "Actrice Chris Lomme speelde ‘Geen oude vrouwtjes’ in woonzorgcentrum Aymonshof",
-      "url": "https://www.dendermonde.be/nieuws/actrice-chris-lomme-speelde-geen-oude-vrouwtjes-in-woonzorgcentrum-aymonshof",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-12-07T20:22:46.162828+00:00",
-      "thema": "algemeen"
-    },
-    {
-      "titel": "RegioDendermondeJan Annemans werd blind, maar wint nu Lion-Francoutprijs als oprichter van scheepvaartmuseum Baasrode: \"Een bekroning\"vr 4 dec.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/jan-annemans-scheepvaartmuseum-baasrode-prijs-lion-francout/",
-      "bron": "VRT NWS",
-      "datum": "2026-12-05T15:59:53.479950+00:00",
-      "thema": "cultuur"
-    },
-    {
-      "titel": "Opheffing tijdelijk onttrekkingsverbod voor alle onttrekkingszones van onbevaarbare waterlopen en publieke grachten",
-      "url": "https://www.dendermonde.be/nieuws/opheffing-tijdelijk-onttrekkingsverbod-voor-alle-onttrekkingszones-van-onbevaarbare-waterlopen-en-pu",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-12-04T15:31:42.814053+00:00",
-      "thema": "natuur"
-    },
-    {
-      "titel": "Hakhoutbeheer langs de Dender en Oude Dender",
-      "url": "https://www.dendermonde.be/nieuws/hakhoutbeheer-langs-de-waterweg",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-12-04T15:31:42.814034+00:00",
-      "thema": "natuur"
-    },
-    {
-      "titel": "RegioMeiseOnbekende gooit grote steen op wagen van Jens op snelweg in Meise: \"Seconde later en hij zat door voorruit\"do 3 dec.",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/meise-steen-a12-bestelwagen-bluts-gooier/",
-      "bron": "VRT NWS",
-      "datum": "2026-12-04T15:31:40.647874+00:00",
-      "thema": "mobiliteit"
-    },
-    {
-      "titel": "RegioDendermondeJan Annemans werd blind, maar wint nu Lion-Francoutprijs als oprichter van scheepvaartmuseum Baasrode: \"Een bekroning\"10 uur geleden",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/03/jan-annemans-scheepvaartmuseum-baasrode-prijs-lion-francout/",
-      "bron": "VRT NWS",
-      "datum": "2026-12-04T15:31:40.647790+00:00",
-      "thema": "cultuur"
-    },
-    {
-      "titel": "Kerstmarkt zorgt voor tijdelijke verkeersmaatregelen in Denderhoutem.",
-      "url": "https://denderjournaal.be/kerstmarkt-zorgt-voor-tijdelijke-verkeersmaatregelen-in-denderhoutem/",
-      "bron": "Dender Journaal",
-      "datum": "Wed, 02 Dec 2026 16:00:27 +0000",
-      "thema": "mobiliteit"
-    },
-    {
-      "titel": "Woonmaatschappij Dender-Zuid waarschuwt voor gevolgen van afschaffing kredietbemiddeling: “Sociale lener dreigt in de kou te staan”",
-      "url": "https://denderjournaal.be/woonmaatschappij-dender-zuid-waarschuwt-voor-gevolgen-van-afschaffing-kredietbemiddeling-sociale-lener-dreigt-in-de-kou-te-staan/",
-      "bron": "Dender Journaal",
-      "datum": "Wed, 02 Dec 2026 16:39:23 +0000",
-      "thema": "natuur"
-    },
-    {
-      "titel": "Verko waarschuwt uit voorzorg: wees waakzaak met persoonlijke gegevens",
-      "url": "https://www.dendermonde.be/nieuws/cyberincident-recyclageparken",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-12-02T03:47:29.085191+00:00",
-      "thema": "algemeen"
-    },
-    {
-      "titel": "Stad Dendermonde stuurt meerjarenplan 2027 technisch bij",
-      "url": "https://www.dendermonde.be/nieuws/stad-dendermonde-stuurt-meerjarenplan-2027-technisch-bij",
-      "bron": "Stad Dendermonde",
-      "datum": "2026-12-02T03:47:29.085166+00:00",
-      "thema": "politiek"
     }
   ],
   "weekly": [
     {
       "week": "2026-W44",
-      "aantal": 8
+      "aantal": 6
     },
     {
       "week": "2026-W45",
@@ -436,6 +436,10 @@
     {
       "week": "2026-W52",
       "aantal": 7
+    },
+    {
+      "week": "2027-W00",
+      "aantal": 11
     }
   ]
 }
