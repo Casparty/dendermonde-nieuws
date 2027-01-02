@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2027-01-01T15:29:01.904083",
+  "gegenereerd": "2027-01-02T14:11:19.490593",
   "themas": [
     {
       "naam": "natuur",
@@ -7,7 +7,7 @@
     },
     {
       "naam": "politiek",
-      "aantal": 24
+      "aantal": 23
     },
     {
       "naam": "mobiliteit",
@@ -18,11 +18,11 @@
       "aantal": 14
     },
     {
-      "naam": "algemeen",
-      "aantal": 9
+      "naam": "sport",
+      "aantal": 8
     },
     {
-      "naam": "sport",
+      "naam": "algemeen",
       "aantal": 8
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "naam": "Stad Dendermonde",
-      "aantal": 21
+      "aantal": 19
     }
   ],
   "recent": [
@@ -403,7 +403,7 @@
   "weekly": [
     {
       "week": "2026-W44",
-      "aantal": 6
+      "aantal": 1
     },
     {
       "week": "2026-W45",
